@@ -1,0 +1,33 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "AoC: Run current day",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/aoc.cjs",
+      "args": ["run", "${fileDirname}"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**"]
+    },
+    {
+      "name": "AoC: Run day (prompt)",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/aoc.cjs",
+      "args": ["run", "${input:day}"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**"]
+    }
+  ],
+  "inputs": [
+    {
+      "id": "day",
+      "type": "promptString",
+      "description": "Day number (1-25)",
+      "default": "1"
+    }
+  ]
+}

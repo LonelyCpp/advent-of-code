@@ -1,0 +1,11 @@
+{
+  "name": "advent-of-code",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Advent of Code solutions, all years in one repo",
+  "scripts": {
+    "aoc": "node scripts/aoc.cjs",
+    "aoc:watch": "node scripts/aoc.cjs watch"
+  },
+  "license": "ISC"
+}

@@ -1,0 +1,30 @@
+{
+  "AoC day template": {
+    "prefix": "aocday",
+    "body": [
+      "/**",
+      " * Day ${1:1} — ${2:2026}",
+      " * https://adventofcode.com/${2:2026}/day/${1:1}",
+      " */",
+      "",
+      "const sample = `$3`;",
+      "",
+      "const expected = {",
+      "  1: null,",
+      "  2: null,",
+      "};",
+      "",
+      "function part1(input) {",
+      "  $0",
+      "  return null;",
+      "}",
+      "",
+      "function part2(input) {",
+      "  return null;",
+      "}",
+      "",
+      "module.exports = { sample, expected, part1, part2 };"
+    ],
+    "description": "Scaffold an Advent of Code solution file"
+  }
+}

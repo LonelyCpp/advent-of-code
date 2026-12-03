@@ -1,0 +1,60 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "AoC: Run current day",
+      "type": "process",
+      "command": "node",
+      "args": ["scripts/aoc.cjs", "run", "${fileDirname}"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "group": { "kind": "build", "isDefault": true },
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "AoC: Watch current day",
+      "type": "process",
+      "command": "node",
+      "args": ["scripts/aoc.cjs", "watch", "${fileDirname}"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "AoC: Run all days",
+      "type": "process",
+      "command": "node",
+      "args": ["scripts/aoc.cjs", "all"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "group": "test",
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "AoC: New day…",
+      "type": "process",
+      "command": "node",
+      "args": ["scripts/aoc.cjs", "new", "${input:day}"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "AoC: Fetch input…",
+      "type": "process",
+      "command": "node",
+      "args": ["scripts/aoc.cjs", "fetch", "${input:day}"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true },
+      "problemMatcher": []
+    }
+  ],
+  "inputs": [
+    {
+      "id": "day",
+      "type": "promptString",
+      "description": "Day number (1-25)",
+      "default": "1"
+    }
+  ]
+}
